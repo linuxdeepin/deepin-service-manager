@@ -1,3 +1,12 @@
+deepin-service-manager (6.3.0) unstable; urgency=medium
+
+  * chore: Sync by
+    https://github.com/linuxdeepin/.github/commit/88d36aea6c90c8d1de4d42
+    c68aebbf72bcb80b1c
+  * chore: Sync release-line guard template
+
+ -- Fangxun Zhao <zhaofangxun@uniontech.com>  Thu, 10 Dec 2026 17:31:26 +0800
+
 deepin-service-manager (1.0.25) unstable; urgency=medium
 
   * fix(hook): guard QTDbusHook service map with mutex
